@@ -12,7 +12,7 @@ and tests can all import it.
 
 import { createHash } from "node:crypto";
 
-export const MIRROR_OWNER = "lucasliet";
+export const MIRROR_OWNER = "dutchschultz0";
 export const MIRROR_REPO = "ps5-custom-payloads";
 export const MIRROR_PREFIX = "mirror-";
 export const MANIFEST_ASSET = "payloads.json";
