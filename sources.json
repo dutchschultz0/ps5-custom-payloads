@@ -1,121 +1,26 @@
 {
-  "name": "Lucas PS5 Payloads",
+  "name": "Shevy GTA VI Payloads",
   "sources": [
     {
-      "name": "Pegasus DL",
-      "repo": "pegasus-ps5/pegasus-dl",
-      "asset": "pegasus_dl.elf",
-      "description": "Direct package downloader for PS5 with a local web interface, catalog sources, queue management and file management.",
-      "category": "Stores"
-    },
-    {
-      "name": "Orbit Store",
-      "repo": "saawant12/orbit-store-ps5",
-      "asset": "orbit_store.elf",
-      "description": "A modern PS5 download manager with a native TV app, resumable downloads and phone controls.",
-      "category": "Stores"
-    },
-    {
-      "name": "RecompStore",
-      "repo": "elripalda/RecompStore",
-      "asset": "RecompStore-Installer.elf",
-      "description": "The free homebrew app store for jailbroken PS5, installing and updating recompiled game ports, emulators, apps and tools from the console.",
-      "category": "Stores"
-    },
-    {
-      "name": "OnionHEN",
-      "repo": "aydencharles/onionHEN",
-      "asset": "OnionHEN.elf",
-      "description": "All-in-one PS5 HEN and Toolbox with payload management, cheats, overlays and background services.",
-      "category": "Unlocking"
-    },
-    {
-      "name": "WebKit Autoloader",
-      "repo": "itsPLK/ps5-webkit-autoloader",
-      "asset": "webkit-autoloader-installer.elf",
-      "asset_pattern": "^webkit-autoloader-installer(_v[\\d.]+)?\\.elf$",
-      "description": "Installer payload that sets up a fully offline WebKit exploit autoloader served from the console itself.",
-      "category": "Unlocking"
-    },
-    {
-      "name": "Prospero Manager",
-      "repo": "notmaj0r/ProsperoMgr",
-      "asset": "ProsperoMgr.elf",
-      "description": "Web-based all-in-one PS5 manager for files, payloads, PKGs, saves, processes, thermal controls and more.",
+      "name": "VI-Patch",
+      "repo": "ZiZc3/VI-Patch",
+      "asset": "vi-patch.elf",
+      "description": "GTA VI PPSA38500 patch suite (FPS, visuals, extras).",
       "category": "Utilities"
     },
     {
-      "name": "Game Compressor",
-      "repo": "juma-sayeh/PS5-Game-Compressor",
-      "asset": "game-compressor.elf",
-      "description": "Standalone PS5 payload for compressing, unpacking, validating, repairing and moving ShadowMountPlus-mounted games.",
+      "name": "mvfg auto 120",
+      "repo": "Swordpdf/ps5-mvfg",
+      "asset": "auto-mvfg120.elf",
+      "description": "PS5 Pro frame generation, auto 120 Hz build.",
       "category": "Utilities"
     },
     {
-      "name": "APR Emu Updater",
-      "repo": "tsuramatsu1/apr-emu-updater",
-      "asset": "apr_emu_updater.elf",
-      "asset_pattern": "^apr_emu_updater(_v[\\d.]+)?\\.elf$",
-      "description": "Keeps APR Emu up to date on installed PS5 titles from a web interface on the console.",
-      "category": "Utilities"
-    },
-    {
-      "name": "AnyPad",
-      "repo": "mistervampi/AnyPad-PS5",
-      "asset": "AnyPad-PS5.elf",
-      "asset_pattern": "^AnyPad-PS5(-.+)?\\.elf$",
-      "description": "Resident payload that connects DualShock 4, Xbox, Switch Pro, 8BitDo and other Bluetooth gamepads as virtual DualSense controllers.",
-      "category": "Utilities"
-    },
-    {
-      "name": "OmniPad",
-      "repo": "diegobarbosaa/OmniPad-PS5",
-      "asset": "OmniPad-PS5.elf",
-      "asset_pattern": "^OmniPad-PS5(-.+)?\\.elf$",
-      "description": "Universal controller engine with USB/2.4GHz hotplug and a web dashboard for third-party pads on jailbroken PS5s.",
-      "category": "Utilities"
-    },
-    {
-      "name": "Tailscale",
-      "repo": "holdmysocks/ps5-tailscale",
-      "asset": "tailscale.elf",
-      "description": "Puts a jailbroken PS5 on your Tailscale network: Remote Play from anywhere, Taildrop, and the console's services at its tailnet address.",
-      "category": "Utilities"
-    },
-    {
-      "name": "PS4Mount",
-      "repo": "gasb07/ps4mount",
-      "asset": "ps4mount.elf",
-      "description": "Mounts PS4 fake PKGs from a USB drive on jailbroken PS5s without installing to internal storage, with update and add-on support and a web panel.",
-      "category": "Utilities"
-    },
-    {
-      "name": "Dump Forge",
-      "repo": "quer3q/ps5-dump-forge",
-      "asset": "ps5-dump-forge-ps5.elf",
-      "asset_pattern": "^ps5-dump-forge(-.+)?-ps5\\.elf$",
-      "description": "Converts and edits PS5 game dumps in any format (folders, exFAT, ffpkg, FPKG), packs zstd/LZ4 and installs PKGs, from a web UI on the console.",
-      "category": "Utilities"
-    },
-    {
-      "name": "Kraken Mount",
-      "repo": "quer3q/kraken-mount",
-      "asset": "kraken-mount.elf",
-      "description": "Minimalist game mounter that registers debug PKGs and folder dumps — plain or packed with zstd/LZ4 — from the internal SSD, M.2 and USB drives on the home screen without installing them.",
-      "category": "Utilities"
-    },
-    {
-      "name": "Kstuff-ng",
-      "repo": "EchoStretch/kstuff-ng",
-      "asset": "kstuff.elf",
-      "description": "Kernel payload enabling FPKG installation, homebrew execution, and SELF decryption on jailbroken PS5s (firmware 1.00–13.60).",
-      "category": "Unlocking"
-    },
-    {
-      "name": "LPZ Framegen",
-      "repo": "Lilpez/LPZ-Framegen",
-      "asset": "lpz_framegen.elf",
-      "description": "Frame generation for PPSA38500 on a jailbroken PS5: 30 -> 60 FPS with MihawkGen + Guard and optional Lossless Scaling.",
+      "name": "PS5 Fan Control",
+      "repo": "owendswang/ps5-fan-control",
+      "asset": "ps5-fan-control.elf",
+      "asset_pattern": "^ps5-fan-control(-v[\\d.]+)?\\.elf$",
+      "description": "Custom fan curve for PS5.",
       "category": "Utilities"
     }
   ]
