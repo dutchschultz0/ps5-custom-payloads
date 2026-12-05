@@ -1,34 +1,34 @@
 [
   {
     "name": "VI-Patch",
-    "filename": "vi-patch_v1.9.2.elf",
-    "url": "https://github.com/dutchschultz0/ps5-custom-payloads/releases/download/mirror-20261204020344/vi-patch_v1.9.2.elf",
+    "filename": "vi-patch_v1.9.4.elf",
+    "url": "https://github.com/dutchschultz0/ps5-custom-payloads/releases/download/mirror-20261205011600/vi-patch_v1.9.4.elf",
     "source": "https://github.com/ZiZc3/VI-Patch/releases",
-    "source_direct": "https://github.com/dutchschultz0/ps5-custom-payloads/releases/download/mirror-20261204020344/vi-patch_v1.9.2.elf",
+    "source_direct": "https://github.com/dutchschultz0/ps5-custom-payloads/releases/download/mirror-20261205011600/vi-patch_v1.9.4.elf",
     "description": "GTA VI PPSA38500 patch suite (FPS, visuals, extras).",
-    "last_update": "2026-12-03",
-    "version": "v1.9.2",
+    "last_update": "2026-12-04",
+    "version": "v1.9.4",
     "category": "Utilities",
-    "checksum": "5b03645fd5d0e152eca5b7cb4bb81b2ab3fa55af9f99ce4ed5082aeacc97ad05"
+    "checksum": "83bad0e843b0e7c51c29f0db70717458ac89df8f65ba44a0af748b40432d84b3"
   },
   {
     "name": "mvfg auto 120",
-    "filename": "auto-mvfg120_v0.8.elf",
-    "url": "https://github.com/dutchschultz0/ps5-custom-payloads/releases/download/mirror-20261204020344/auto-mvfg120_v0.8.elf",
+    "filename": "auto-mvfg120_v0.9.elf",
+    "url": "https://github.com/dutchschultz0/ps5-custom-payloads/releases/download/mirror-20261205011600/auto-mvfg120_v0.9.elf",
     "source": "https://github.com/Swordpdf/ps5-mvfg/releases",
-    "source_direct": "https://github.com/dutchschultz0/ps5-custom-payloads/releases/download/mirror-20261204020344/auto-mvfg120_v0.8.elf",
+    "source_direct": "https://github.com/dutchschultz0/ps5-custom-payloads/releases/download/mirror-20261205011600/auto-mvfg120_v0.9.elf",
     "description": "PS5 Pro frame generation, auto 120 Hz build.",
-    "last_update": "2026-12-02",
-    "version": "v0.8",
+    "last_update": "2026-12-04",
+    "version": "v0.9",
     "category": "Utilities",
-    "checksum": "0e11382f54fe54ef715c71aff9113c8cc4cc601d9c8a5240fa45304d3ce5933f"
+    "checksum": "b951778e8807ce9f00bb077ce418446aa9c10b4f4e3f8f6ddc8b99704ecd514e"
   },
   {
     "name": "PS5 Fan Control",
     "filename": "ps5-fan-control_v0.3.elf",
-    "url": "https://github.com/dutchschultz0/ps5-custom-payloads/releases/download/mirror-20261204020344/ps5-fan-control_v0.3.elf",
+    "url": "https://github.com/dutchschultz0/ps5-custom-payloads/releases/download/mirror-20261205011600/ps5-fan-control_v0.3.elf",
     "source": "https://github.com/owendswang/ps5-fan-control/releases",
-    "source_direct": "https://github.com/dutchschultz0/ps5-custom-payloads/releases/download/mirror-20261204020344/ps5-fan-control_v0.3.elf",
+    "source_direct": "https://github.com/dutchschultz0/ps5-custom-payloads/releases/download/mirror-20261205011600/ps5-fan-control_v0.3.elf",
     "description": "Custom fan curve for PS5.",
     "last_update": "2026-08-08",
     "version": "v0.3",
